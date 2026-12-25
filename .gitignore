@@ -1,0 +1,16 @@
+# Ignore everything by default (catches extensionless compiled binaries,
+# object files, build folders, logs, and OS/editor temp files)
+*
+
+# Allow directories so nested source files can be tracked
+!*/
+
+# Track C++ source files, headers, docs, and .gitignore
+!*.cpp
+!*.cc
+!*.cxx
+!*.c++
+!*.h
+!*.hpp
+!.gitignore
+!README.md

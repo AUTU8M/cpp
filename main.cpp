@@ -2,10 +2,9 @@
 using namespace std;
 
 int main() {
-int a;
-cin >> a;
-cout << "the new sum is "<< a*2 << "\n" ;
- 
-return 0;
 
+    cout << "hello world!  ";
+    cout << "hello" << endl;
+
+    return 0;
 }
