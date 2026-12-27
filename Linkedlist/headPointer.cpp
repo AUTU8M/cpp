@@ -23,6 +23,5 @@ int main() {
 
     // acess the first Node
     cout << head->data;
-    cout << head->next;
     return 0;
 }
