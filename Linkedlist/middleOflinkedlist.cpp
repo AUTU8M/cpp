@@ -2,7 +2,7 @@
 using namespace std;
 
 // function definition
-int middleIndex(int nodecount) {
+int middlenextIndex(int nodecount) {
     int middle = nodecount / 2;
     return middle;
 }
@@ -11,7 +11,7 @@ int middleIndex(int nodecount) {
 
 struct Node {
     int data;
-    Node *index;
+    Node *nextIndex;
 };
 
 int main() {
@@ -24,34 +24,34 @@ int main() {
     n5.data = 50;
     n6.data = 60;
 
-    n1.index = &n2;
-    n2.index = &n3;
-    n3.index = &n4;
-    n4.index = &n5;
-    n5.index = &n6;
-    n6.index = nullptr;
+    n1.nextIndex = &n2;
+    n2.nextIndex = &n3;
+    n3.nextIndex = &n4;
+    n4.nextIndex = &n5;
+    n5.nextIndex = &n6;
+    n6.nextIndex = nullptr;
 
     Node *head = &n1;
     Node *current = head;
 
-    // Write your algorithm here
     int nodecount = 0;
 
     while (current != nullptr) {
-        current = current->index;
+        current = current->nextIndex;
         nodecount++;
     }
-    cout << "number of nodes:  " << nodecount << "\n";
+    cout << "node count is : " << nodecount;
+    int midval = middlenextIndex(nodecount);
+    cout << "\nmiddle element is : " << midval << endl;
 
-    int mid = middleIndex(nodecount);
     current = head;
 
-    for (int i = 0; i < mid; i++) {
-        current = current->index;
+    for (int i = 0; i < midval; i++) {
+        current = current->nextIndex;
     }
     while (current != nullptr) {
         cout << current->data << " ";
-        current = current->index;
+        current = current->nextIndex;
     }
 
     return 0;
