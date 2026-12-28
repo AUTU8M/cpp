@@ -23,7 +23,7 @@ int main() {
     Node *current = head;
     while (current != nullptr) {
         current = current->next;
-        c += 1;
+        c++;
     }
 
     cout << "total node count : " << c;
