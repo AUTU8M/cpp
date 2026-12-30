@@ -7,7 +7,7 @@ int middlenextIndex(int nodecount) {
     return middle;
 }
 
-// the linkedlist
+// the linkedlist leetcode
 
 struct Node {
     int data;
