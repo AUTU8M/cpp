@@ -13,7 +13,7 @@ struct Node {
     int data;
     Node *nextIndex;
 };
-
+// anothe one
 int main() {
     Node n1, n2, n3, n4, n5, n6;
 
